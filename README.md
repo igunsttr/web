@@ -5,11 +5,10 @@ HOW TO :
 -----Ketikkan di Cmd------
 cd d:
 cd web
-pip install django
-pip install pillow
-pip install django-tinymce
-pip install -U django-jazzmin
-
+python -m  install django
+python -m  install pillow
+python -m install django-tinymce
+python -m pip install django-jazzmin
 
 django-admin startproject namaproyek
 python manage.py makemigrations namaproyek
