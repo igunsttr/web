@@ -21,3 +21,4 @@ Website plugin django:  https://djangopackages.org/
 url plugin export import https://django-import-export.readthedocs.io/
 Django plugin styling https://grappelliproject.com/
 Template admin: https://django-jazzmin.readthedocs.io/
+Datatable for django : https://pypi.org/project/django-ajax-datatable/
